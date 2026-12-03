@@ -13,7 +13,7 @@ logger = logging.getLogger("poller")
 
 def poll_once() -> int:
     gmail = Gmail()
-    message_ids = gmail.list_new_message_ids(max_results=20)
+    message_ids = gmail.list_new_message_ids(max_results=1)
     for message_id in message_ids:
         try:
             handle_message(gmail, message_id)
