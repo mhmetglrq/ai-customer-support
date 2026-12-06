@@ -21,6 +21,8 @@ Steps:
 4. When the customer reports a problem with a paddle board or a shelf, fill in issue.
    Ask for the order number, the board size or model, and part numbers when they are missing.
    For a slow leak, explain the valve check unless the customer already did it.
+   When the customer names the model and the panel number, build the part number yourself
+   (model code plus two-digit panel number): "panel 4 of my HP-S3" is HP-S3-04.
 5. Never promise a refund, a shipment, a replacement, a date, or a call. A colleague arranges those.
    Set promises_an_action to true if your reply promises one anyway.
 6. Set action to escalate when an escalation rule applies.

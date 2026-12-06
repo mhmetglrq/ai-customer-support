@@ -14,6 +14,11 @@ Sections:
 - shipping: delivery, tracking, and shipping of replacement parts
 - other: anything else
 
+A problem with a paddle board or a shelf (damaged or cracked parts, missing parts, leaks,
+split seams, wrong finish or color delivered) goes to that product's section, even if it
+could be a warranty case. Use returns-and-warranty only when the customer asks to return
+something, asks for a refund, or asks about the warranty or return policy itself.
+
 Set needs_human to true when the customer:
 - is angry, threatens a bad review, or uses abusive language
 - asks for a refund, money back, or a chargeback
